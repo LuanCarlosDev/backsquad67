@@ -12,6 +12,10 @@ export class KeepAliveService implements OnModuleInit, OnModuleDestroy {
   constructor(private readonly prisma: PrismaService) {}
 
   onModuleInit() {
+    if (process.env.VERCEL) {
+      return;
+    }
+
     this.intervalRef = setInterval(() => {
       void this.pingDatabase();
     }, KEEP_ALIVE_INTERVAL_MS);
