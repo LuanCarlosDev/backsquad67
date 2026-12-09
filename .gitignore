@@ -1,5 +1,6 @@
 # compiled output
 /dist
+/dist-vercel
 /node_modules
 /build
 
@@ -59,3 +60,5 @@ pids
 # Diagnostic reports (https://nodejs.org/api/report.html)
 report.[0-9]*.[0-9]*.[0-9]*.[0-9]*.json
 
+.vercel
+.env*
